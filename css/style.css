@@ -94,6 +94,28 @@ button {
   border-radius: 2px;
 }
 
+/* Skip link: first tab stop, visible only while focused */
+.skip-link {
+  position: fixed;
+  top: 12px; left: 12px;
+  z-index: 999;
+  padding: 10px 16px;
+  background: var(--accent);
+  color: var(--bg);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: var(--radius-sm);
+  transform: translateY(-200%);
+  transition: transform .18s var(--ease-out);
+}
+.skip-link:focus-visible, .skip-link:focus {
+  transform: translateY(0);
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+main:focus { outline: none; }
+
 /* ---------- Typography ---------- */
 h1, h2, h3, h4 {
   font-family: var(--font-display);
@@ -225,7 +247,7 @@ section { padding: 96px 0; position: relative; }
   border: 1px solid var(--accent);
   border-radius: var(--radius-sm);
   color: var(--accent);
-  transition: all .25s var(--ease-out);
+  transition: background-color .25s var(--ease-out), color .25s var(--ease-out), border-color .25s var(--ease-out), border-radius .25s var(--ease-out), box-shadow .25s var(--ease-out), opacity .25s var(--ease-out), transform .25s var(--ease-out);
 }
 .nav-cta:hover {
   background: var(--accent);
@@ -268,7 +290,7 @@ section { padding: 96px 0; position: relative; }
   width: 24px; height: 2px;
   background: var(--text);
   border-radius: 2px;
-  transition: all .3s var(--ease-out);
+  transition: background-color .3s var(--ease-out), color .3s var(--ease-out), border-color .3s var(--ease-out), border-radius .3s var(--ease-out), box-shadow .3s var(--ease-out), opacity .3s var(--ease-out), transform .3s var(--ease-out);
 }
 
 /* ---------- Hero ----------
@@ -761,7 +783,7 @@ section { padding: 96px 0; position: relative; }
   font-size: 0.86rem;
   font-weight: 500;
   color: var(--text-dim);
-  transition: all .25s var(--ease-out);
+  transition: background-color .25s var(--ease-out), color .25s var(--ease-out), border-color .25s var(--ease-out), border-radius .25s var(--ease-out), box-shadow .25s var(--ease-out), opacity .25s var(--ease-out), transform .25s var(--ease-out);
 }
 .project-wide-rail .project-links a:hover {
   border-color: var(--accent);
@@ -822,7 +844,7 @@ section { padding: 96px 0; position: relative; }
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   color: var(--text-dim);
-  transition: all .25s var(--ease-out);
+  transition: background-color .25s var(--ease-out), color .25s var(--ease-out), border-color .25s var(--ease-out), border-radius .25s var(--ease-out), box-shadow .25s var(--ease-out), opacity .25s var(--ease-out), transform .25s var(--ease-out);
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -853,7 +875,7 @@ section { padding: 96px 0; position: relative; }
   border-radius: var(--radius-md);
   padding: 24px;
   position: relative;
-  transition: all .3s var(--ease-out);
+  transition: background-color .3s var(--ease-out), color .3s var(--ease-out), border-color .3s var(--ease-out), border-radius .3s var(--ease-out), box-shadow .3s var(--ease-out), opacity .3s var(--ease-out), transform .3s var(--ease-out);
 }
 .project-module:hover { border-color: var(--border-strong); }
 .project-module-head {
@@ -923,7 +945,7 @@ section { padding: 96px 0; position: relative; }
   background: var(--bg-elevated);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
-  transition: all .3s var(--ease-out);
+  transition: background-color .3s var(--ease-out), color .3s var(--ease-out), border-color .3s var(--ease-out), border-radius .3s var(--ease-out), box-shadow .3s var(--ease-out), opacity .3s var(--ease-out), transform .3s var(--ease-out);
 }
 .project-icon svg { width: 22px; height: 22px; }
 .project-card:hover .project-icon { color: var(--text-dim); }
@@ -1224,7 +1246,7 @@ section { padding: 96px 0; position: relative; }
   border-radius: 50%;
   background: rgba(0, 0, 0, .4);
   color: var(--text);
-  transition: all .25s var(--ease-out);
+  transition: background-color .25s var(--ease-out), color .25s var(--ease-out), border-color .25s var(--ease-out), border-radius .25s var(--ease-out), box-shadow .25s var(--ease-out), opacity .25s var(--ease-out), transform .25s var(--ease-out);
 }
 .cert-lightbox .lb-close:hover {
   background: var(--accent);
