@@ -80,7 +80,7 @@
 
             <p class="hero-lead" data-seq style="--i:2">
               I build frontend applications with React, Next.js and Angular.
-              My work includes an Arabic pharmacy catalogue, a support platform and a Kanban board.
+              My work includes an Arabic store, a pharmacy catalogue, a support platform and a Kanban board.
               I've also worked on freelance web and design projects since July 2023.
             </p>
 
@@ -304,8 +304,8 @@
         </div>
 
         <p class="projects-lead">
-          Three projects from my CV: a customer support platform, a pharmacy catalogue and a Kanban board.
-          You can try each one and explore the source code.
+          Five projects from my CV: a customer support platform, an Arabic store, a pharmacy catalogue, a Kanban
+          board and a book manager. You can try each one and explore the source code.
         </p>
 
         <div class="projects-grid">
@@ -426,6 +426,49 @@
             </div>
           </article>
 
+          <article class="project-card project-card--wide">
+            <span class="project-badge">Arabic-first store taking real orders</span>
+            <div class="project-wide">
+              <div class="project-wide-main">
+                <div class="project-head">
+                  <span class="project-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            </span>
+                  <h3 class="project-title">Loqta Store - Arabic E-commerce</h3>
+                </div>
+                <p class="project-desc">
+                  A right-to-left store for a small Egyptian reseller, built with <strong>Next.js 15, TypeScript and
+                  Supabase</strong>. Visitors search <strong>88 products</strong>, filter by category and price, add to
+                  a cart and check out with cash on delivery; the order is written to Postgres and can be tracked
+                  afterwards with its number and the customer's phone. An admin dashboard manages orders, statuses and
+                  products.
+                </p>
+                <ul class="project-wide-points">
+                  <li>Prices and shipping are recalculated inside a Postgres function, so a tampered browser request cannot change the total</li>
+                  <li>Row-level security keeps visitors to active products and their own order, while admins get full access</li>
+                  <li>Order tracking, shipping zones and the admin flow all run on the same schema</li>
+                </ul>
+              </div>
+
+              <aside class="project-wide-rail">
+                <div class="project-links">
+                  <a href="https://laqtashop.vercel.app/" target="_blank" rel="noopener">Live demo</a>
+                  <a href="https://github.com/omar65978/loqta-store-app" target="_blank" rel="noopener">Source</a>
+                </div>
+                <span class="rail-label">Stack</span>
+                <div class="project-tags">
+                  <span class="project-tag">Next.js 15</span>
+                  <span class="project-tag">React 19</span>
+                  <span class="project-tag">TypeScript</span>
+                  <span class="project-tag">Supabase</span>
+                  <span class="project-tag">PostgreSQL RLS</span>
+                  <span class="project-tag">RTL layout</span>
+                  <span class="project-tag">Vercel</span>
+                </div>
+              </aside>
+            </div>
+          </article>
+
         <ol class="project-list">
           <li class="pl-item">
           <div class="pl-top">
@@ -440,6 +483,23 @@
           <div class="pl-foot">
             <span class="pl-claim">Signal-only store with CDK drag-and-drop, deployed on Vercel</span>
             <span class="pl-stack">Angular 20, Signals, Angular CDK, Drag &amp; Drop, TypeScript, Responsive UI, Vercel</span>
+          </div>
+        </li>
+
+        <li class="pl-item">
+          <div class="pl-top">
+            <h3 class="pl-title">Shelf - Personal Book Manager</h3>
+            <div class="pl-links">
+              <a href="https://book-manager-puce.vercel.app/" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/omar65978/book-manager" target="_blank" rel="noopener">Source</a>
+            </div>
+          </div>
+          <p class="pl-desc">A React library app for browsing, searching and editing a book collection: add and edit
+          books, filter by genre, mark what you have read and keep favourites. The catalogue ships with the app and your
+          changes stay in the browser, so it works with no backend.</p>
+          <div class="pl-foot">
+            <span class="pl-claim">React 19 with TanStack Query and Zod-validated forms, no backend required</span>
+            <span class="pl-stack">React 19, TypeScript, Vite, TanStack Query, React Hook Form, Zod, React Router, Vercel</span>
           </div>
         </li>
 
